@@ -243,7 +243,7 @@ We use MongoDB for its flexible schema, perfect for storing varied menu structur
 2.  Select the specific root directory (e.g., `frontend/customer_quickbite`).
 3.  Vercel automatically detects Vite.
 4.  Add Environment Variables (`VITE_API_URL`, `VITE_CLERK_PUBLISHABLE_KEY`).
-5.  Deploy! Repeat for other 3 apps.
+5.  Deploy! Repeat for the other 3 apps.
 
 ---
 
@@ -266,7 +266,7 @@ We use MongoDB for its flexible schema, perfect for storing varied menu structur
 - **Phase 4**: Driver live location tracking on a map for customers.
 
 ## 11. Contributors
-- **Mohan** - Lead Developer & Architect
+- **Badri** - Lead Developer & Architect
 
 
 
